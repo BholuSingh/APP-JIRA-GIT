@@ -1,0 +1,3 @@
+# Fixtures for offline mode
+# Phase 1 will add: asc_hangrate_response.json
+# Phase 2 will add: jira_editmeta.json etc.

@@ -1,0 +1,20 @@
+# Pre-commit hooks for oxi-mcp (ASC + Jira integration)
+# Install: pre-commit install
+# Run: pre-commit run --all-files
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.4.0
+    hooks:
+      - id: ruff
+        args: [--fix]
+  - repo: https://github.com/psf/black
+    rev: 24.10.0
+    hooks:
+      - id: black
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v1.11.2
+    hooks:
+      - id: mypy
+        additional_dependencies: [pydantic, fastmcp, python-dotenv]
+        args: [--ignore-missing-imports]
+        pass_filenames: false

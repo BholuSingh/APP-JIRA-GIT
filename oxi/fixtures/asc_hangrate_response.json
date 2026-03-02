@@ -1,0 +1,41 @@
+[
+  {
+    "attributes": {
+      "value": 2.43,
+      "unit": "PERCENT",
+      "period": "2026-02-21..2026-02-28",
+      "metricType": "hangRate",
+      "appVersion": "1.24.0",
+      "osVersion": "17.3",
+      "deviceModel": "iPhone15,3",
+      "territory": "US",
+      "sampleCount": 18500
+    }
+  },
+  {
+    "attributes": {
+      "value": 1.89,
+      "unit": "PERCENT",
+      "period": "2026-02-21..2026-02-28",
+      "metricType": "hangRate",
+      "appVersion": "1.24.0",
+      "osVersion": "17.2",
+      "deviceModel": "iPhone14,5",
+      "territory": "IN",
+      "sampleCount": 8200
+    }
+  },
+  {
+    "attributes": {
+      "value": 1.12,
+      "unit": "PERCENT",
+      "period": "2026-02-21..2026-02-28",
+      "metricType": "hangRate",
+      "appVersion": "1.23.0",
+      "osVersion": "17.3",
+      "deviceModel": "iPhone15,3",
+      "territory": "US",
+      "sampleCount": 12000
+    }
+  }
+]
